@@ -5,6 +5,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\external\lib\src\Shiron.Logging\Shiron.Logging.csproj" />
+    <ProjectReference Include="..\..\external\lib\src\Shiron.Utils\Shiron.Utils.csproj" />
+    <ProjectReference Include="..\..\external\lib\src\Shiron.Profiling\Shiron.Profiling.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Spectre.Console" Version="0.50.0" />
     <PackageReference Include="Spectre.Console.Cli" Version="0.50.0" />
   </ItemGroup>
